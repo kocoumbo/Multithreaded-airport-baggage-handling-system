@@ -1,0 +1,1 @@
+public record Bag(String id, String destination, double weight) { }
