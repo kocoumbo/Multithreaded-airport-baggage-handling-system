@@ -1,7 +1,7 @@
 public class Config {
 
-    public static final long STUDENT_ID = 22011957L;
-    public static final String STUDENT_NAME = "MARDOCHEE KABANGU";
+    public static final long STUDENT_ID = 212345678L;
+    public static final String STUDENT_NAME = "Your name";
 
     public static final int LAST_DIGIT = (int) (STUDENT_ID % 10);
     public static final int BUFFER_CAPACITY = 5 + (LAST_DIGIT % 6);
