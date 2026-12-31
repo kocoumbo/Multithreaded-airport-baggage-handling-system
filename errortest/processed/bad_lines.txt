@@ -1,0 +1,5 @@
+NORMAL
+F01-B01, IST, 18.4
+hello
+F01-B03, ESB, heavy
+F01-B04, AYT, 7.0

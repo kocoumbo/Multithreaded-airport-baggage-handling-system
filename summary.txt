@@ -1,0 +1,5 @@
+Student ID: 22011957
+Files processed: 50
+Total bags: 954
+Total weight: 18853.3 kg
+Personalized statistic (verification code): 116
